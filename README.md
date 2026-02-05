@@ -82,6 +82,8 @@ CSV Dataset – Sales and outlet data
 Data Modeling – Fact and dimension relationships
 ***
 ### DashBoards
+![BlinkIT Sales Dashboard](Blinkit_overview.png.png)
+![ SaleBlinkITs Dashboard](Blankit_insights.png.png)
 
 
 ***
